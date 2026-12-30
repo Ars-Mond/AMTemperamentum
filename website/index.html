@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ru" data-mood="melancholic">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AM Temperamentum — геометрический гротеск</title>
+  <meta name="description" content="Геометрический гротеск с поправкой на глаз — для светлого текста на тёмном экране. Кириллица, латиница и греческий, шесть начертаний.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="AM Temperamentum">
+  <meta property="og:description" content="Геометрический гротеск с поправкой на глаз — для светлого текста на тёмном экране.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/AMTemperamentum-VF.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- main.js makes the page work and then loads Anime.js: from the CDN, or from js/vendor if the CDN is out of reach. -->
+  <script src="js/glyphs.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+
+<header class="bar">
+  <div class="bar__row">
+    <a class="bar__name" href="#top">AM Temperamentum</a>
+    <nav class="bar__nav" aria-label="Разделы">
+      <a href="#krug">Круг</a>
+      <a href="#ves">Вес</a>
+      <a href="#proba">Проба</a>
+      <a href="#detali">Детали</a>
+      <a href="#chtenie">Чтение</a>
+      <a href="#varianty">Варианты</a>
+      <a href="#yazyki">Языки</a>
+      <a href="#znaki">Знаки</a>
+    </nav>
+    <div class="dots" role="group" aria-label="Темперамент страницы">
+      <button class="dot" type="button" data-mood="melancholic" aria-pressed="true" aria-label="Меланхолик" title="Меланхолик"><span></span></button>
+      <button class="dot" type="button" data-mood="phlegmatic" aria-pressed="false" aria-label="Флегматик" title="Флегматик"><span></span></button>
+      <button class="dot" type="button" data-mood="sanguine" aria-pressed="false" aria-label="Сангвиник" title="Сангвиник"><span></span></button>
+      <button class="dot" type="button" data-mood="choleric" aria-pressed="false" aria-label="Холерик" title="Холерик"><span></span></button>
+    </div>
+  </div>
+  <svg class="string" viewBox="0 0 1000 1" preserveAspectRatio="none" aria-hidden="true"><path d="M0 .5H1000"></path></svg>
+</header>
+
+<main>
+
+<!-- First screen -->
+<section class="hero" aria-label="Первый экран">
+  <div class="hero__top">
+    <p class="hero__lead">Геометрический гротеск с&nbsp;поправкой на&nbsp;глаз&nbsp;— для&nbsp;светлого текста на&nbsp;тёмном экране</p>
+    <div class="hero__facts">
+      <p>Кириллица, латиница и&nbsp;греческий. Шесть начертаний, 744&nbsp;глифа, 19&nbsp;функций OpenType.</p>
+      <a class="button" href="#proba">Набрать свой текст</a>
+    </div>
+    <div class="hero__moods" role="group" aria-labelledby="l-mood">
+      <span class="small" id="l-mood">Темперамент страницы</span>
+      <div class="tiles">
+        <button class="tile" type="button" data-mood="melancholic" aria-pressed="true" style="--cap: 300; --label: 400"><span class="tile__cap" aria-hidden="true">М</span><span class="tile__name">Меланхолик</span></button>
+        <button class="tile" type="button" data-mood="phlegmatic" aria-pressed="false" style="--cap: 450; --label: 500"><span class="tile__cap" aria-hidden="true">Ф</span><span class="tile__name">Флегматик</span></button>
+        <button class="tile" type="button" data-mood="sanguine" aria-pressed="false" style="--cap: 600; --label: 600"><span class="tile__cap" aria-hidden="true">С</span><span class="tile__name">Сангвиник</span></button>
+        <button class="tile" type="button" data-mood="choleric" aria-pressed="false" style="--cap: 800; --label: 700"><span class="tile__cap" aria-hidden="true">Х</span><span class="tile__name">Холерик</span></button>
+      </div>
+    </div>
+  </div>
+  <!-- --wide and --tall are the measure of a line in em: two lines on a wide screen, four on a phone. -->
+  <h1 class="word">
+    <span class="word__line" aria-hidden="true" style="--wide: 4.03"><span class="word__part" style="--tall: 1.91"><span class="word__letter" style="--w: 300; --m-wide: -.033em; --m-tall: -.033em">T</span><span class="word__letter" style="--w: 337; --m-wide: -.0976em; --m-tall: -.0779em">e</span><span class="word__letter" style="--w: 376; --m-wide: .0007em; --m-tall: .0205em">m</span></span><span class="word__part" style="--tall: 1.98"><span class="word__letter" style="--w: 417; --m-wide: .0007em; --m-tall: -.075em">p</span><span class="word__letter" style="--w: 458; --m-wide: .0007em; --m-tall: -.0105em">e</span><span class="word__letter" style="--w: 499; --m-wide: .0007em; --m-tall: -.0105em">r</span><span class="word__letter" style="--w: 541; --m-wide: -.01em; --m-tall: -.0213em">a</span></span></span>
+    <span class="word__line" aria-hidden="true" style="--wide: 3.85"><span class="word__part" style="--tall: 1.97"><span class="word__letter" style="--w: 584; --m-wide: -.065em; --m-tall: -.065em">m</span><span class="word__letter" style="--w: 627; --m-wide: -.0088em; --m-tall: -.0087em">e</span><span class="word__letter" style="--w: 670; --m-wide: -.0088em; --m-tall: -.0087em">n</span></span><span class="word__part" style="--tall: 1.88"><span class="word__letter" style="--w: 713; --m-wide: -.0179em; --m-tall: -.009em">t</span><span class="word__letter" style="--w: 756; --m-wide: -.0088em; --m-tall: .0128em">u</span><span class="word__letter" style="--w: 800; --m-wide: -.0088em; --m-tall: .0128em">m</span></span></span>
+    <span class="hidden">AM Temperamentum</span>
+  </h1>
+</section>
+
+<svg class="string" viewBox="0 0 1000 1" preserveAspectRatio="none" aria-hidden="true"><path d="M0 .5H1000"></path></svg>
+
+<!-- The circle and its correction -->
+<section class="circle" id="krug" aria-labelledby="h-krug">
+  <div class="circle__row">
+    <svg class="circle__figure" role="img" aria-label="Буква «о»: форма из циркуля и её поправки" viewBox="14 -566 594 602">
+      <g class="circle__fan"></g>
+      <path class="circle__shape" fill-rule="evenodd" d="M311 -542.00C468.00 -542.00 574.00 -432.00 574.00 -265C574.00 -98.00 468.00 12.00 311 12.00C154.00 12.00 48.00 -98.00 48.00 -265C48.00 -432.00 154.00 -542.00 311 -542.00ZM311 -468.00C433.00 -468.00 490.00 -378.00 490.00 -265C490.00 -152.00 433.00 -62.00 311 -62.00C189.00 -62.00 132.00 -152.00 132.00 -265C132.00 -378.00 189.00 -468.00 311 -468.00Z"></path>
+      <g class="circle__fan circle__fan--over"></g>
+      <path class="circle__arms"></path>
+      <g class="circle__points"></g>
+    </svg>
+    <div class="circle__text">
+      <h2 id="h-krug">Круг с&nbsp;поправкой</h2>
+      <p>Temperamentum&nbsp;— по-латыни «соразмерная смесь». От&nbsp;того&nbsp;же корня темперамент человека и&nbsp;темперация в&nbsp;музыке, где каждый звук чуть сдвинут, чтобы вместе они звучали ровно.</p>
+      <p>С&nbsp;буквами так&nbsp;же. Чистый круг рядом с&nbsp;прямыми стойками кажется широким, а&nbsp;его верх и&nbsp;низ&nbsp;— тяжёлыми. Поэтому «о» немного поджато с&nbsp;боков, чуть квадратнее, а&nbsp;горизонтали в&nbsp;нём тоньше вертикалей.</p>
+      <div class="circle__slider">
+        <label for="temper">Сила поправки</label>
+        <input id="temper" type="range" min="0" max="3" step="0.01" value="1" aria-valuetext="шрифт">
+        <div class="circle__scale"><span>циркуль</span><span>шрифт</span><span>перебор</span></div>
+      </div>
+      <dl class="circle__numbers">
+        <div><dt>ширина к&nbsp;высоте</dt><dd id="n-width">0,95</dd></div>
+        <div><dt>горизонталь к&nbsp;вертикали</dt><dd id="n-contrast">0,88</dd></div>
+        <div><dt>квадратность дуги</dt><dd id="n-square">0,725</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<svg class="string" viewBox="0 0 1000 1" preserveAspectRatio="none" aria-hidden="true"><path d="M0 .5H1000"></path></svg>
+
+<!-- Six weights -->
+<section class="weights" id="ves" aria-labelledby="h-ves">
+  <div class="head">
+    <h2 id="h-ves">Шесть степеней громкости</h2>
+    <p>От&nbsp;Light до&nbsp;ExtraBold строка удлиняется всего на&nbsp;6&nbsp;%. Вес можно менять на&nbsp;ходу, и&nbsp;вёрстка почти не&nbsp;сдвинется.</p>
+  </div>
+  <div class="stage">
+    <div class="stage__field">
+      <div class="stage__line" style="--y: 756"><span>верхние выносные</span></div>
+      <div class="stage__line stage__line--under" style="--y: 720"><span>прописные</span></div>
+      <div class="stage__line" style="--y: 530"><span>строчные</span></div>
+      <div class="stage__line" style="--y: 0"><span>линия шрифта</span></div>
+      <div class="stage__line" style="--y: -214"><span>нижние выносные</span></div>
+      <div class="nest" aria-hidden="true" style="--x: 17.8cqw"><span class="nest__letter">а</span><span class="nest__cut" style="font-weight: 300">а</span><span class="nest__cut" style="font-weight: 400">а</span><span class="nest__cut" style="font-weight: 500">а</span><span class="nest__cut" style="font-weight: 600">а</span><span class="nest__cut" style="font-weight: 700">а</span><span class="nest__cut" style="font-weight: 800">а</span></div>
+      <div class="nest" aria-hidden="true" style="--x: 46.6cqw"><span class="nest__letter">g</span><span class="nest__cut" style="font-weight: 300">g</span><span class="nest__cut" style="font-weight: 400">g</span><span class="nest__cut" style="font-weight: 500">g</span><span class="nest__cut" style="font-weight: 600">g</span><span class="nest__cut" style="font-weight: 700">g</span><span class="nest__cut" style="font-weight: 800">g</span></div>
+      <div class="nest" aria-hidden="true" style="--x: 76cqw"><span class="nest__letter">8</span><span class="nest__cut" style="font-weight: 300">8</span><span class="nest__cut" style="font-weight: 400">8</span><span class="nest__cut" style="font-weight: 500">8</span><span class="nest__cut" style="font-weight: 600">8</span><span class="nest__cut" style="font-weight: 700">8</span><span class="nest__cut" style="font-weight: 800">8</span></div>
+    </div>
+  </div>
+  <div class="keys" role="group" aria-label="Начертание">
+    <button class="key" type="button" data-weight="300" aria-pressed="false"><span class="key__sound" lang="it" style="font-weight: 300">pianissimo</span><span class="key__name">Light 300</span></button>
+    <button class="key" type="button" data-weight="400" aria-pressed="true"><span class="key__sound" lang="it" style="font-weight: 400">piano</span><span class="key__name">Regular 400</span></button>
+    <button class="key" type="button" data-weight="500" aria-pressed="false"><span class="key__sound" lang="it" style="font-weight: 500">mezzo piano</span><span class="key__name">Medium 500</span></button>
+    <button class="key" type="button" data-weight="600" aria-pressed="false"><span class="key__sound" lang="it" style="font-weight: 600">mezzo forte</span><span class="key__name">SemiBold 600</span></button>
+    <button class="key" type="button" data-weight="700" aria-pressed="false"><span class="key__sound" lang="it" style="font-weight: 700">forte</span><span class="key__name">Bold 700</span></button>
+    <button class="key" type="button" data-weight="800" aria-pressed="false"><span class="key__sound" lang="it" style="font-weight: 800">fortissimo</span><span class="key__name">ExtraBold 800</span></button>
+  </div>
+</section>
+
+<!-- Type your own -->
+<section class="tester flip" id="proba" aria-labelledby="h-proba">
+  <div class="tester__head">
+    <h2 id="h-proba">Наберите своё</h2>
+    <div class="tester__tools small">
+      <div class="chips" role="group" aria-label="Пример текста">
+        <button class="chip" type="button" lang="ru" data-text="Настройщик слушает, как бьются две струны, и&nbsp;ослабляет квинту на&nbsp;волосок" aria-pressed="true">Русский</button>
+        <button class="chip" type="button" lang="en" data-text="Every fifth is tuned a hair too narrow, so that all twelve keys can live together" aria-pressed="false">English</button>
+        <button class="chip" type="button" lang="uk" data-text="Щоб звучали всі тональності, кожну квінту трохи звужують" aria-pressed="false">Українська</button>
+        <button class="chip" type="button" lang="el" data-text="Κάθε πέμπτη κουρδίζεται λίγο πιο στενή, για να ηχούν όλες οι τονικότητες" aria-pressed="false">Ελληνικά</button>
+        <button class="chip" type="button" lang="ru" data-text="Чистая квинта&nbsp;— 701,955 цента, темперированная&nbsp;— ровно 700. Ля первой октавы&nbsp;— 440&nbsp;Гц" aria-pressed="false">Цифры</button>
+      </div>
+      <button class="link" type="button" id="flip">Поменять цвета местами</button>
+    </div>
+  </div>
+  <div class="tester__sliders">
+    <div><div class="tester__name"><label for="t-weight">Вес</label><output for="t-weight">400</output></div><input id="t-weight" type="range" min="300" max="800" step="1" value="400"></div>
+    <div><div class="tester__name"><label for="t-size">Кегль</label><output for="t-size">72</output></div><input id="t-size" type="range" min="12" max="240" step="1" value="72"></div>
+    <div><div class="tester__name"><label for="t-track">Трекинг</label><output for="t-track">0,000</output></div><input id="t-track" type="range" min="-80" max="120" step="1" value="0"></div>
+  </div>
+  <label class="hidden" for="t-text">Ваш текст</label>
+  <textarea id="t-text" lang="ru" spellcheck="false">Настройщик слушает, как бьются две струны, и&nbsp;ослабляет квинту на&nbsp;волосок</textarea>
+</section>
+
+<!-- Details of the drawing -->
+<section class="details" id="detali" aria-labelledby="h-detali">
+  <h2 id="h-detali">Восемь мест, где видна рука</h2>
+  <div class="panels">
+    <article class="panel panel--lead">
+      <svg role="img" aria-label="Слово «эх»: дуги срезаны поперёк штриха, диагонали — вдоль линий шрифта" viewBox="0 -562 1400 574">
+        <clipPath id="cut-rule"><polygon points="182.181,-476.634 259.819,-375.366 332.739,-431.271 255.1,-532.539"></polygon><polygon points="253.819,-154.634 176.181,-53.3662 249.197,2.6126 326.835,-98.6549"></polygon><polygon points="737,0 831,0 890.824,-84 796.824,-84"></polygon><polygon points="1123,0 1217,0 1157.18,-84 1063.18,-84"></polygon><polygon points="745,-530 839,-530 899.062,-446 805.062,-446"></polygon><polygon points="1115,-530 1209,-530 1148.94,-446 1054.94,-446"></polygon></clipPath>
+        <path class="staff" d="M0 -530h1400M0 0h1400"></path>
+        <path class="contour" d="M40 -456L86 -396C147 -444 190 -468 269 -468C373 -468 434 -399 445 -300L233 -300L233 -230L445 -230C434 -131 373 -62 269 -62C193 -62 150 -79 80 -134L34 -74C103 -20 161 12 270 12C419 12 531 -93 531 -265C531 -426 431 -542 267 -542C167 -542 109 -510 40 -456Z" transform="translate(158)"></path>
+        <path class="contour" d="M118 -0L264 -205L410 -0L504 -0L311 -271L496 -530L402 -530L264 -337L126 -530L32 -530L217 -271L24 -0L118 -0Z" transform="translate(713)"></path>
+        <g class="solid" clip-path="url(#cut-rule)"><path d="M40 -456L86 -396C147 -444 190 -468 269 -468C373 -468 434 -399 445 -300L233 -300L233 -230L445 -230C434 -131 373 -62 269 -62C193 -62 150 -79 80 -134L34 -74C103 -20 161 12 270 12C419 12 531 -93 531 -265C531 -426 431 -542 267 -542C167 -542 109 -510 40 -456Z" transform="translate(158)"></path><path d="M118 -0L264 -205L410 -0L504 -0L311 -271L496 -530L402 -530L264 -337L126 -530L32 -530L217 -271L24 -0L118 -0Z" transform="translate(713)"></path></g>
+        <line class="draft" x1="163.2" y1="-501.4" x2="278.8" y2="-350.6"></line><line class="draft" x1="340" y1="-517.3" x2="145.6" y2="-368.2"></line><polyline class="draft" points="234.4,-408.5 216.9,-395.2 203.5,-412.6"></polyline><line class="draft" x1="272.8" y1="-179.4" x2="157.2" y2="-28.6"></line><line class="draft" x1="334" y1="-12.7" x2="139.6" y2="-161.8"></line><polyline class="draft" points="201.6,-86.5 184.2,-99.9 197.5,-117.4"></polyline><line class="draft" x1="1083" y1="-122.2" x2="1225.1" y2="77.4"></line><line class="draft" x1="1074.8" y1="-408" x2="1217.3" y2="-607.3"></line><line class="draft" x1="871" y1="-122.2" x2="728.9" y2="77.4"></line><line class="draft" x1="879.2" y1="-408" x2="736.7" y2="-607.3"></line><line class="draft" x1="653" y1="-530" x2="1303" y2="-530"></line><line class="draft" x1="653" y1="0" x2="1303" y2="0"></line>
+      </svg>
+      <div class="panel__text">
+        <h3>Два вида среза</h3>
+        <p>Штрих кончается либо точно поперёк себя, как дуги «э», либо по&nbsp;горизонтали, параллельно линии шрифта, как диагонали «х». На&nbsp;этом построен весь шрифт. Исключений немного: колено «g» и&nbsp;скос «t».</p>
+      </div>
+    </article>
+    <article class="panel">
+      <svg role="img" aria-label="Буква «а» с прямой полкой" viewBox="-96 -562 700 574">
+        <clipPath id="cut-a"><polygon points="226,-241 456,-241 456,-311 226,-311"></polygon></clipPath>
+        <path class="staff" d="M-96 -530h700M-96 0h700"></path>
+        <path class="contour" d="M376 -311L226 -311C127 -311 52 -252 52 -150C52 -45 131 12 230 12C280 12 345 -1 376 -45L376 -0L456 -0L456 -351C456 -460 380 -542 264 -542C185 -542 139 -516 74 -463L122 -405C172 -446 205 -468 264 -468C337 -468 376 -419 376 -350C376 -337 376 -324 376 -311ZM376 -241L376 -120C346 -74 286 -60 234 -60C177 -60 134 -90 134 -151C134 -209 173 -241 230 -241L376 -241Z"></path>
+        <g class="solid" clip-path="url(#cut-a)"><path d="M376 -311L226 -311C127 -311 52 -252 52 -150C52 -45 131 12 230 12C280 12 345 -1 376 -45L376 -0L456 -0L456 -351C456 -460 380 -542 264 -542C185 -542 139 -516 74 -463L122 -405C172 -446 205 -468 264 -468C337 -468 376 -419 376 -350C376 -337 376 -324 376 -311ZM376 -241L376 -120C346 -74 286 -60 234 -60C177 -60 134 -90 134 -151C134 -209 173 -241 230 -241L376 -241Z"></path></g>
+        <line class="draft" x1="-96" y1="-311" x2="604" y2="-311"></line><line class="draft" x1="-96" y1="-241" x2="604" y2="-241"></line>
+      </svg>
+      <div class="panel__text">
+        <h3>Полка</h3>
+        <p>Перемычка «а» отходит от&nbsp;стойки ровной горизонталью и&nbsp;только потом сворачивает в&nbsp;чашу.</p>
+      </div>
+    </article>
+    <article class="panel">
+      <svg role="img" aria-label="Буква «n» с тонкой врезкой дуги" viewBox="-51 -562 700 574">
+        <clipPath id="cut-n"><polygon points="156,-390 262,-420 262,-560 156,-560"></polygon></clipPath>
+        <path class="staff" d="M-51 -530h700M-51 0h700"></path>
+        <path class="contour" d="M156 -398C187 -451 250 -468 308 -468C393 -468 442 -413 442 -329L442 -0L522 -0L522 -330C522 -452 442 -542 313 -542C258 -542 189 -527 156 -478L156 -530L76 -530L76 -0L156 -0L156 -398Z"></path>
+        <g class="solid" clip-path="url(#cut-n)"><path d="M156 -398C187 -451 250 -468 308 -468C393 -468 442 -413 442 -329L442 -0L522 -0L522 -330C522 -452 442 -542 313 -542C258 -542 189 -527 156 -478L156 -530L76 -530L76 -0L156 -0L156 -398Z"></path></g>
+        <circle class="bite" cx="172.4" cy="-456.2" r="27.2"></circle><circle class="draft" cx="116" cy="-200" r="40"></circle><circle class="draft" cx="482" cy="-200" r="40"></circle><line class="draft" x1="76" y1="-200" x2="522" y2="-200"></line>
+      </svg>
+      <div class="panel__text">
+        <h3>Тонкая врезка</h3>
+        <p>Дуга выходит из&nbsp;стойки на&nbsp;треть тоньше самой стойки, и&nbsp;в&nbsp;углу не&nbsp;собирается пятно.</p>
+      </div>
+    </article>
+    <article class="panel">
+      <svg role="img" aria-label="Буква «g» с коленом и наклонной перекладиной" viewBox="-62 -330 700 574">
+        <clipPath id="cut-g"><polygon points="116,-271 178,-229 118,-117 387,-42 331,12 151,-38 75,-59 45,-67 45,-137"></polygon></clipPath>
+        <path class="staff" d="M-62 0h700M-62 214h700"></path>
+        <path class="contour" d="M45 -137L45 -67L75 -59C54 -26 41 13 41 52C41 178 166 226 273 226C378 226 499 179 499 56C499 -7 438 -28 387 -42L118 -117L178 -229C205 -217 235 -212 265 -212C362 -212 455 -271 455 -377C455 -409 446 -440 428 -466L535 -466L535 -530L340 -530C316 -538 291 -542 265 -542C168 -542 75 -483 75 -377C75 -337 89 -300 116 -271L45 -137ZM151 -38L331 12C365 22 423 32 423 77C423 145 326 160 275 160C204 160 117 130 117 46C117 15 128 -17 151 -38ZM377 -377C377 -312 326 -276 265 -276C204 -276 153 -312 153 -377C153 -442 204 -478 265 -478C326 -478 377 -442 377 -377Z"></path>
+        <g class="solid" clip-path="url(#cut-g)"><path d="M45 -137L45 -67L75 -59C54 -26 41 13 41 52C41 178 166 226 273 226C378 226 499 179 499 56C499 -7 438 -28 387 -42L118 -117L178 -229C205 -217 235 -212 265 -212C362 -212 455 -271 455 -377C455 -409 446 -440 428 -466L535 -466L535 -530L340 -530C316 -538 291 -542 265 -542C168 -542 75 -483 75 -377C75 -337 89 -300 116 -271L45 -137ZM151 -38L331 12C365 22 423 32 423 77C423 145 326 160 275 160C204 160 117 130 117 46C117 15 128 -17 151 -38ZM377 -377C377 -312 326 -276 265 -276C204 -276 153 -312 153 -377C153 -442 204 -478 265 -478C326 -478 377 -442 377 -377Z"></path></g>
+        <line class="draft" x1="-62" y1="-167.2" x2="638" y2="28"></line><line class="draft" x1="-62" y1="-97.2" x2="638" y2="97.3"></line>
+      </svg>
+      <div class="panel__text">
+        <h3>Колено</h3>
+        <p>Верхний кружок переходит в&nbsp;петлю через колено и&nbsp;наклонную перекладину. Торец колена вертикальный, и&nbsp;это исключение из&nbsp;правила срезов.</p>
+      </div>
+    </article>
+    <article class="panel">
+      <svg role="img" aria-label="Буква «б» с прямым флагом" viewBox="-43 -790 700 574">
+        <clipPath id="cut-b"><polygon points="395,-660 530,-660 530,-770 395,-770"></polygon></clipPath>
+        <path class="staff" d="M-43 -756h700M-43 -720h700M-43 -530h700"></path>
+        <path class="contour" d="M139 -483C158 -596 228 -681 351 -681C403 -681 455 -680 507 -680L507 -756C337 -756 226 -772 130 -656C86 -604 63 -538 55 -472C51 -434 51 -305 51 -265C51 -110 143 12 307 12C471 12 563 -110 563 -265C563 -420 471 -542 307 -542C247 -542 187 -525 139 -483ZM135 -265C135 -374 187 -468 307 -468C427 -468 479 -374 479 -265C479 -156 427 -62 307 -62C187 -62 135 -156 135 -265Z"></path>
+        <g class="solid" clip-path="url(#cut-b)"><path d="M139 -483C158 -596 228 -681 351 -681C403 -681 455 -680 507 -680L507 -756C337 -756 226 -772 130 -656C86 -604 63 -538 55 -472C51 -434 51 -305 51 -265C51 -110 143 12 307 12C471 12 563 -110 563 -265C563 -420 471 -542 307 -542C247 -542 187 -525 139 -483ZM135 -265C135 -374 187 -468 307 -468C427 -468 479 -374 479 -265C479 -156 427 -62 307 -62C187 -62 135 -156 135 -265Z"></path></g>
+        <line class="draft" x1="-43" y1="-680" x2="657" y2="-680"></line><line class="draft" x1="507" y1="-590" x2="507" y2="-790"></line>
+      </svg>
+      <div class="panel__text">
+        <h3>Флаг</h3>
+        <p>Хвост «б» выпрямляется в&nbsp;короткую полку. Тот&nbsp;же жест в&nbsp;хвостах «у», «t», «f» и&nbsp;«j».</p>
+      </div>
+    </article>
+    <article class="panel">
+      <svg role="img" aria-label="Буква «t» со скошенной верхушкой" viewBox="-173 -790 700 574">
+        <clipPath id="cut-t"><polygon points="100,-530 230,-530 230,-690 100,-690"></polygon></clipPath>
+        <path class="staff" d="M-173 -756h700M-173 -720h700M-173 -530h700"></path>
+        <path class="contour" d="M319 -74L255 -74C224 -74 203 -94 203 -124L203 -458L327 -458L327 -530L203 -530L203 -664L123 -634L123 -530L27 -530L27 -458L123 -458L123 -124C123 -50 183 -0 254 -0L319 -0L319 -74Z"></path>
+        <g class="solid" clip-path="url(#cut-t)"><path d="M319 -74L255 -74C224 -74 203 -94 203 -124L203 -458L327 -458L327 -530L203 -530L203 -664L123 -634L123 -530L27 -530L27 -458L123 -458L123 -124C123 -50 183 -0 254 -0L319 -0L319 -74Z"></path></g>
+        <line class="draft" x1="-173" y1="-523" x2="527" y2="-785.5"></line><line class="draft" x1="-173" y1="-634" x2="527" y2="-634"></line>
+      </svg>
+      <div class="panel__text">
+        <h3>Скос</h3>
+        <p>Второе исключение: верх «t» и&nbsp;всех букв на&nbsp;её&nbsp;основе срезан наискось. Перекладина под&nbsp;ним строго горизонтальна.</p>
+      </div>
+    </article>
+    <article class="panel">
+      <svg role="img" aria-label="Буква «л» с прямой наклонной ногой" viewBox="-100 -562 700 574">
+        <clipPath id="cut-el"><polygon points="19,0 100,0 220,-460 158,-530"></polygon></clipPath>
+        <path class="staff" d="M-100 -530h700M-100 0h700"></path>
+        <path class="contour" d="M220 -460L401 -460L401 -0L481 -0L481 -530L158 -530L19 -0L100 -0L220 -460Z"></path>
+        <g class="solid" clip-path="url(#cut-el)"><path d="M220 -460L401 -460L401 -0L481 -0L481 -530L158 -530L19 -0L100 -0L220 -460Z"></path></g>
+        <line class="draft" x1="15.9" y1="12" x2="166.4" y2="-562"></line><line class="draft" x1="96.9" y1="12" x2="246.6" y2="-562"></line>
+      </svg>
+      <div class="panel__text">
+        <h3>Шаг</h3>
+        <p>Левая нога «л» отставлена ровной диагональю и&nbsp;не&nbsp;изгибается у&nbsp;основания. Форма со&nbsp;спуском есть среди запасных.</p>
+      </div>
+    </article>
+    <article class="panel panel--last">
+      <svg role="img" aria-label="Прописная «М» снизу: три опоры на линии шрифта" viewBox="76 -562 700 574">
+        <clipPath id="cut-em"><polygon points="92,0 176,0 176,-120 92,-120"></polygon><polygon points="377,0 475,0 523,-120 329,-120"></polygon><polygon points="676,0 760,0 760,-120 676,-120"></polygon></clipPath>
+        <path class="staff" d="M76 -530h700M76 0h700"></path>
+        <path class="contour" d="M176 -508L377 -0L475 -0L676 -508L676 -0L760 -0L760 -720L675 -720L426 -91L177 -720L92 -720L92 -0L176 -0L176 -508Z"></path>
+        <g class="solid" clip-path="url(#cut-em)"><path d="M176 -508L377 -0L475 -0L676 -508L676 -0L760 -0L760 -720L675 -720L426 -91L177 -720L92 -720L92 -0L176 -0L176 -508Z"></path></g>
+        <line class="draft" x1="76" y1="0" x2="776" y2="0"></line>
+      </svg>
+      <div class="panel__text">
+        <h3>Монумент</h3>
+        <p>Стойки «М» строго вертикальны, а&nbsp;середина опускается до&nbsp;самой линии шрифта и&nbsp;встаёт на&nbsp;неё плоской подошвой.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Poster: the second phrase takes the place of the first when the title has been looked at for two seconds -->
+<section class="poster" id="afisha" aria-labelledby="h-afisha">
+  <div class="poster__top"><span>И. С. Бах</span><span>24&nbsp;прелюдии и&nbsp;фуги, том I, 1722</span></div>
+  <div class="poster__box">
+    <h2 class="title" id="h-afisha">
+      <span class="phrase phrase--one" aria-hidden="true">
+        <span class="phrase__line"><span class="phrase__part" style="--w: 300; --track: -.02em; --left: -.032em; --right: -.031em">Хорошо</span><span class="phrase__part" style="--w: 800; --track: -.02em; --left: -.01em; --right: -.026em">темпери-</span></span>
+        <span class="phrase__line"><span class="phrase__part" style="--w: 800; --track: -.01em; --left: -.05em; --right: -.04em">рованный</span><span class="phrase__part" style="--w: 300; --track: -.01em; --left: -.082em; --right: -.04em">клавир</span></span>
+      </span>
+      <span class="phrase phrase--two" aria-hidden="true">
+        <span class="phrase__line"><span class="phrase__part" style="--w: 300; --track: -.03em; --left: -.062em; --right: -.014em">Очень</span><span class="phrase__part" style="--w: 800; --track: -.03em; --left: -.009em; --right: -.016em">хулига-</span></span>
+        <span class="phrase__line"><span class="phrase__part" style="--w: 800; --track: -.02em; --left: -.05em; --right: -.03em">нистый</span><span class="phrase__part" style="--w: 300; --track: -.02em; --left: -.021em; --right: -.004em">друг</span></span>
+      </span>
+      <span class="hidden">Хорошо темперированный клавир</span>
+    </h2>
+  </div>
+  <ol class="poster__keys">
+    <li><span>846</span><span>До&nbsp;мажор</span></li>
+    <li><span>847</span><span>до&nbsp;минор</span></li>
+    <li><span>848</span><span>До-диез мажор</span></li>
+    <li><span>849</span><span>до-диез минор</span></li>
+    <li><span>850</span><span>Ре&nbsp;мажор</span></li>
+    <li><span>851</span><span>ре&nbsp;минор</span></li>
+    <li><span>852</span><span>Ми-бемоль мажор</span></li>
+    <li><span>853</span><span>ми-бемоль минор</span></li>
+    <li><span>854</span><span>Ми&nbsp;мажор</span></li>
+    <li><span>855</span><span>ми&nbsp;минор</span></li>
+    <li><span>856</span><span>Фа&nbsp;мажор</span></li>
+    <li><span>857</span><span>фа&nbsp;минор</span></li>
+    <li><span>858</span><span>Фа-диез мажор</span></li>
+    <li><span>859</span><span>фа-диез минор</span></li>
+    <li><span>860</span><span>Соль мажор</span></li>
+    <li><span>861</span><span>соль минор</span></li>
+    <li><span>862</span><span>Ля-бемоль мажор</span></li>
+    <li><span>863</span><span>соль-диез минор</span></li>
+    <li><span>864</span><span>Ля&nbsp;мажор</span></li>
+    <li><span>865</span><span>ля&nbsp;минор</span></li>
+    <li><span>866</span><span>Си-бемоль мажор</span></li>
+    <li><span>867</span><span>си-бемоль минор</span></li>
+    <li><span>868</span><span>Си&nbsp;мажор</span></li>
+    <li><span>869</span><span>си&nbsp;минор</span></li>
+  </ol>
+</section>
+
+<!-- Small sizes -->
+<section class="reading" id="chtenie" aria-labelledby="h-chtenie">
+  <div class="head">
+    <h2 id="h-chtenie">Мелкий кегль на&nbsp;тёмном и&nbsp;на&nbsp;светлом</h2>
+    <div class="reading__tools">
+      <p>Интервалы выверены оптически от&nbsp;6&nbsp;до&nbsp;48&nbsp;пунктов: если сжимать трекинг, буквы в&nbsp;слове слипаются почти одновременно.</p>
+      <div class="chips small" role="group" aria-label="Кегль текста">
+        <button class="chip chip--short" type="button" data-size="12" aria-pressed="false">12</button>
+        <button class="chip chip--short" type="button" data-size="14" aria-pressed="false">14</button>
+        <button class="chip chip--short" type="button" data-size="16" aria-pressed="true">16</button>
+        <button class="chip chip--short" type="button" data-size="18" aria-pressed="false">18</button>
+        <button class="chip chip--short" type="button" data-size="21" aria-pressed="false">21</button>
+      </div>
+    </div>
+  </div>
+  <div class="panes">
+    <div class="pane"><div>
+      <p>Квинта звучит чисто, когда частоты двух струн относятся как 3&nbsp;:&nbsp;2. Двенадцать таких квинт подряд должны&nbsp;бы привести к&nbsp;исходной ноте семью октавами выше&nbsp;— и&nbsp;не&nbsp;приводят. Лишней остаётся пифагорова комма, почти четверть полутона.</p>
+      <p>Равномерная темперация делит комму на&nbsp;двенадцать частей и&nbsp;прячет по&nbsp;одной в&nbsp;каждую квинту. Чистых интервалов, кроме октавы, больше нет, зато играть можно в&nbsp;любой тональности.</p>
+      <p>У&nbsp;букв своя комма. Точная окружность, одинаковый штрих и&nbsp;ровный шаг по&nbsp;отдельности безупречны, а&nbsp;рядом фальшивят. Приходится понемногу отступать в&nbsp;каждом месте.</p>
+    </div></div>
+    <div class="pane flip"><div>
+      <p>Квинта звучит чисто, когда частоты двух струн относятся как 3&nbsp;:&nbsp;2. Двенадцать таких квинт подряд должны&nbsp;бы привести к&nbsp;исходной ноте семью октавами выше&nbsp;— и&nbsp;не&nbsp;приводят. Лишней остаётся пифагорова комма, почти четверть полутона.</p>
+      <p>Равномерная темперация делит комму на&nbsp;двенадцать частей и&nbsp;прячет по&nbsp;одной в&nbsp;каждую квинту. Чистых интервалов, кроме октавы, больше нет, зато играть можно в&nbsp;любой тональности.</p>
+      <p>У&nbsp;букв своя комма. Точная окружность, одинаковый штрих и&nbsp;ровный шаг по&nbsp;отдельности безупречны, а&nbsp;рядом фальшивят. Приходится понемногу отступать в&nbsp;каждом месте.</p>
+    </div></div>
+  </div>
+</section>
+
+<!-- Alternates: --tag is the OpenType feature that the cell switches -->
+<section class="features" id="varianty" aria-labelledby="h-varianty">
+  <div class="head">
+    <h2 id="h-varianty">Запасные формы и&nbsp;цифры</h2>
+    <p>Нажмите на&nbsp;ячейку, чтобы включить или выключить.</p>
+  </div>
+  <div class="cells">
+    <button class="cell" type="button" aria-pressed="true" style="--tag: 'ss01'"><span class="cell__box"><span class="cell__sample">gigue</span></span><span class="cell__name"><span>Одноэтажная g</span><span></span></span></button>
+    <button class="cell" type="button" aria-pressed="false" style="--tag: 'ss02'"><span class="cell__box"><span class="cell__sample">allegro</span></span><span class="cell__name"><span>l без&nbsp;хвоста</span><span></span></span></button>
+    <button class="cell" type="button" aria-pressed="false" style="--tag: 'ss03'"><span class="cell__box"><span class="cell__sample">лад</span></span><span class="cell__name"><span>л&nbsp;со&nbsp;спуском</span><span></span></span></button>
+    <button class="cell" type="button" aria-pressed="true" style="--tag: 'dlig'"><span class="cell__box"><span class="cell__sample">The act</span></span><span class="cell__name"><span>Редкие лигатуры</span><span></span></span></button>
+    <button class="cell" type="button" aria-pressed="false" style="--tag: 'tnum'"><span class="cell__box"><span class="cell__sample cell__sample--two">11:17&#10;20:48</span></span><span class="cell__name"><span>Цифры для&nbsp;таблиц</span><span></span></span></button>
+    <button class="cell" type="button" aria-pressed="false" style="--tag: 'onum'"><span class="cell__box"><span class="cell__sample">1722</span></span><span class="cell__name"><span>Цифры для&nbsp;текста</span><span></span></span></button>
+    <button class="cell" type="button" aria-pressed="true" style="--tag: 'frac'"><span class="cell__box"><span class="cell__sample">3/2 4/3</span></span><span class="cell__name"><span>Дроби</span><span></span></span></button>
+    <button class="cell" type="button" aria-pressed="false" style="--tag: 'case'"><span class="cell__box"><span class="cell__sample">(А–Я)</span></span><span class="cell__name"><span>Знаки под&nbsp;прописные</span><span></span></span></button>
+  </div>
+</section>
+
+<!-- Languages -->
+<section class="languages" id="yazyki" aria-labelledby="h-yazyki">
+  <div class="head">
+    <h2 id="h-yazyki">Настроение на&nbsp;тридцати языках</h2>
+    <p>А&nbsp;знаков хватает больше чем на&nbsp;триста: от&nbsp;исландского до&nbsp;македонского. Проверено по&nbsp;базе Hyperglot.</p>
+  </div>
+  <ul class="moodwords">
+    <li><b lang="ru" style="--w: 500">настроение</b><span>русский</span></li>
+    <li><b lang="de" style="--w: 300">Stimmung</b><span>немецкий</span></li>
+    <li><b lang="uk" style="--w: 800">настрій</b><span>украинский</span></li>
+    <li><b lang="fr" style="--w: 400">humeur</b><span>французский</span></li>
+    <li><b lang="el" style="--w: 600">διάθεση</b><span>греческий</span></li>
+    <li><b lang="cs" style="--w: 300">nálada</b><span>чешский</span></li>
+    <li><b lang="be" style="--w: 700">настрой</b><span>белорусский</span></li>
+    <li><b lang="lv" style="--w: 400">noskaņojums</b><span>латышский</span></li>
+    <li><b lang="it" style="--w: 800">umore</b><span>итальянский</span></li>
+    <li><b lang="sr" style="--w: 300">расположење</b><span>сербский</span></li>
+    <li><b lang="sv" style="--w: 600">stämning</b><span>шведский</span></li>
+    <li><b lang="tr" style="--w: 400">ruh hâli</b><span>турецкий</span></li>
+    <li><b lang="en" style="--w: 800">temper</b><span>английский</span></li>
+    <li><b lang="mk" style="--w: 300">расположение</b><span>македонский</span></li>
+    <li><b lang="ga" style="--w: 700">giúmar</b><span>ирландский</span></li>
+    <li><b lang="ro" style="--w: 400">dispoziție</b><span>румынский</span></li>
+    <li><b lang="da" style="--w: 600">humør</b><span>датский</span></li>
+    <li><b lang="bg" style="--w: 300">настроение</b><span>болгарский</span></li>
+    <li><b lang="pl" style="--w: 800">nastrój</b><span>польский</span></li>
+    <li><b lang="fi" style="--w: 400">mieliala</b><span>финский</span></li>
+    <li><b lang="sl" style="--w: 500">razpoloženje</b><span>словенский</span></li>
+    <li><b lang="hu" style="--w: 300">hangulat</b><span>венгерский</span></li>
+    <li><b lang="es" style="--w: 700">ánimo</b><span>испанский</span></li>
+    <li><b lang="is" style="--w: 400">geðslag</b><span>исландский</span></li>
+    <li><b lang="nl" style="--w: 600">stemming</b><span>нидерландский</span></li>
+    <li><b lang="pt" style="--w: 300">disposição</b><span>португальский</span></li>
+    <li><b lang="sk" style="--w: 700">rozpoloženie</b><span>словацкий</span></li>
+    <li><b lang="lt" style="--w: 400">nuotaika</b><span>литовский</span></li>
+    <li><b lang="hr" style="--w: 500">raspoloženje</b><span>хорватский</span></li>
+    <li><b lang="et" style="--w: 800">meeleolu</b><span>эстонский</span></li>
+  </ul>
+</section>
+
+<svg class="string" viewBox="0 0 1000 1" preserveAspectRatio="none" aria-hidden="true"><path d="M0 .5H1000"></path></svg>
+
+<!-- All glyphs: the table is filled by main.js from js/glyphs.js -->
+<section class="glyphs" id="znaki" aria-labelledby="h-znaki">
+  <div class="glyphs__head">
+    <h2 id="h-znaki">Все знаки</h2>
+    <div class="chips small" id="groups" role="group" aria-label="Группа знаков"></div>
+  </div>
+  <div class="glyphs__row">
+    <div class="loupe">
+      <div class="loupe__field"><span class="loupe__glyph" aria-hidden="true">Ж</span></div>
+      <p class="loupe__data"><span id="g-code">U+0416</span><span class="soft">ширина <span id="g-width">926</span></span></p>
+    </div>
+    <div class="glyphs__side">
+      <div class="faces" role="group" aria-label="Начертание">
+        <button class="face" type="button" data-weight="300" aria-pressed="false"><span class="face__glyph" aria-hidden="true" style="font-weight: 300">Ж</span><span class="face__name">Light</span></button>
+        <button class="face" type="button" data-weight="400" aria-pressed="true"><span class="face__glyph" aria-hidden="true" style="font-weight: 400">Ж</span><span class="face__name">Regular</span></button>
+        <button class="face" type="button" data-weight="500" aria-pressed="false"><span class="face__glyph" aria-hidden="true" style="font-weight: 500">Ж</span><span class="face__name">Medium</span></button>
+        <button class="face" type="button" data-weight="600" aria-pressed="false"><span class="face__glyph" aria-hidden="true" style="font-weight: 600">Ж</span><span class="face__name">SemiBold</span></button>
+        <button class="face" type="button" data-weight="700" aria-pressed="false"><span class="face__glyph" aria-hidden="true" style="font-weight: 700">Ж</span><span class="face__name">Bold</span></button>
+        <button class="face" type="button" data-weight="800" aria-pressed="false"><span class="face__glyph" aria-hidden="true" style="font-weight: 800">Ж</span><span class="face__name">ExtraBold</span></button>
+      </div>
+      <div class="table" id="table"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<svg class="string" viewBox="0 0 1000 1" preserveAspectRatio="none" aria-hidden="true"><path d="M0 .5H1000"></path></svg>
+
+<!-- The end, as scores mark it in six languages -->
+<footer class="ending">
+  <p class="last">
+    <span lang="it" class="is-on" style="--em: 1.84; --left: -.013em">fine</span>
+    <span lang="fr" aria-hidden="true" style="--em: 1.21; --left: -.013em">fin</span>
+    <span lang="de" aria-hidden="true" style="--em: 3.91; --left: -.015em">Schluss</span>
+    <span lang="ru" aria-hidden="true" style="--em: 3.03; --left: -.05em">конец</span>
+    <span lang="uk" aria-hidden="true" style="--em: 3.26; --left: -.05em">кінець</span>
+    <span lang="el" aria-hidden="true" style="--em: 2.84; --left: -.006em">τέλος</span>
+  </p>
+  <div class="ending__row">
+    <div class="chips small" id="tongues" role="group" aria-label="Язык слова">
+      <button class="chip" type="button" aria-pressed="true">итальянский</button>
+      <button class="chip" type="button" aria-pressed="false">французский</button>
+      <button class="chip" type="button" aria-pressed="false">немецкий</button>
+      <button class="chip" type="button" aria-pressed="false">русский</button>
+      <button class="chip" type="button" aria-pressed="false">украинский</button>
+      <button class="chip" type="button" aria-pressed="false">греческий</button>
+    </div>
+    <div class="ending__note">
+      <p>Fine&nbsp;— так в&nbsp;нотах отмечают конец пьесы. А&nbsp;<a href="#top" lang="it">da capo</a> значит «с&nbsp;начала».</p>
+      <p class="soft">AM Temperamentum, 2026</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
