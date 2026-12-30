@@ -1,0 +1,45 @@
+# Operating system
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Temporary files and backups
+*.tmp
+*.bak
+*.log
+
+# Python tooling for fonts: fontmake, gftools, fontbakery
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Intermediate font build files
+build/
+master_ufo/
+instance_ufos/
+instance_ufo/
+.ninja_log
+.ninja_deps
+build.ninja
+build.stamp
+proof/
+
+# Node.js
+node_modules/
+
+# Secrets
+.env
+.env.*

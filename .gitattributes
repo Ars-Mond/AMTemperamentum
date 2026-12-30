@@ -1,0 +1,16 @@
+# Text files are stored and checked out with LF on every platform.
+* text=auto eol=lf
+
+# Font binaries
+*.ttf    filter=lfs diff=lfs merge=lfs -text
+*.otf    filter=lfs diff=lfs merge=lfs -text
+*.ttc    filter=lfs diff=lfs merge=lfs -text
+*.woff   filter=lfs diff=lfs merge=lfs -text
+*.woff2  filter=lfs diff=lfs merge=lfs -text
+
+# Archives
+*.zip    filter=lfs diff=lfs merge=lfs -text
+*.7z     filter=lfs diff=lfs merge=lfs -text
+
+# The web font stays in regular Git: static hosting such as GitHub Pages does not resolve LFS pointers.
+website/fonts/*  !filter binary
