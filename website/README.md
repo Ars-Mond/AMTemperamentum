@@ -2,14 +2,13 @@
 
 Страница шрифта. Чистые HTML, CSS и JavaScript, без сборки. Анимации — [Anime.js](https://animejs.com) 5.1.0.
 
-## Как опубликовать на GitHub Pages
+## Публикация
 
-Сайт лежит в папке `website/`, а режим **Deploy from a branch** берёт страницу только из корня репозитория или из `/docs`. Поэтому нужен workflow GitHub Actions, который публикует папку `website/`:
+Сайт опубликован на GitHub Pages: <https://ars-mond.github.io/AMTemperamentum/>.
 
-1. Добавь workflow с `actions/upload-pages-artifact` (`path: website`) и `actions/deploy-pages`.
-2. Открой **Settings → Pages** и в разделе **Build and deployment** выбери источник **GitHub Actions**.
+Папку `website/` публикует workflow [`pages.yml`](../.github/workflows/pages.yml) при каждом её изменении в ветке `master`. Запустить публикацию вручную можно на вкладке **Actions → Deploy website → Run workflow**.
 
-Адрес страницы: `https://ИМЯ.github.io/РЕПОЗИТОРИЙ/`. Все пути внутри относительные, поэтому имя репозитория может быть любым.
+Все пути внутри относительные, поэтому сайт работает по любому адресу.
 
 ## Что где лежит
 
